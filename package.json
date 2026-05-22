@@ -1,0 +1,14 @@
+{
+  "name": "blink-pylon-integration",
+  "version": "0.1.0",
+  "description": "Blink agent that integrates with Pylon for proactive customer onboarding",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run --watch src/agent.ts",
+    "start": "bun run src/agent.ts"
+  },
+  "dependencies": {
+    "blink": "latest",
+    "ai": "^4.0.0"
+  }
+}
